@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple daily task tracker that saves tasks in your browser.">
+  <title>Daily Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">SMALL STEPS, EVERY DAY</p>
+      <h1>Daily Task Tracker</h1>
+      <p class="subtitle">Make a plan. Get things done.</p>
+    </header>
+
+    <form id="task-form" aria-label="Add a task">
+      <label class="sr-only" for="task-input">New task</label>
+      <input id="task-input" type="text" maxlength="100" placeholder="What do you need to do?" required>
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="task-area" aria-live="polite">
+      <div class="section-heading">
+        <h2>Your tasks</h2>
+        <span id="task-count">0 tasks left</span>
+      </div>
+      <ul id="task-list"></ul>
+      <p id="empty-state">Nothing here yet. Add your first task above.</p>
+      <button id="clear-completed" class="secondary" type="button">Clear completed</button>
+    </section>
+
+    <footer>Tasks are saved locally in this browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
